@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My CS Journey | Student Blog</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+<nav>
+    <div class="logo">MyJourney.</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#ojt">OJT</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <div class="tag">MY STUDENT PORTFOLIO</div>
+
+        <h1>
+            My Journey as a
+            <span>Computer Science</span>
+            Student
+        </h1>
+
+        <p>
+            Every programmer starts somewhere.
+            This is my story, from my first year in college
+            to my On-the-Job Training experience.
+            A journey filled with challenges, learning,
+            experiences, and personal growth.
+        </p>
+
+        <a href="#journey" class="btn">Explore My Journey →</a>
+    </div>
+
+    <div>
+        <!-- Replace profile.jpg with your own photo -->
+        <img src="myphoto.jpg" alt="My Profile Photo" class="profile">
+    </div>
+
+</section>
+
+<!-- COLLEGE JOURNEY -->
+<section id="journey">
+
+    <div class="section-title">
+        <h2>My College <span>Journey</span></h2>
+        <p>Four years of learning, discovering, and growing.</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="year">FIRST YEAR</div>
+            <h3>The Beginning</h3>
+            <p>
+                My first year introduced me to the world
+                of Computer Science. I started learning
+                programming fundamentals, computer concepts,
+                and problem-solving.
+            </p>
+            <span class="lesson">
+                Lesson: Every great journey starts with learning.
+            </span>
+        </div>
+
+        <div class="card">
+            <div class="year">SECOND YEAR</div>
+            <h3> Building Skills</h3>
+            <p>
+                I continued developing my programming skills
+                and understanding how software works.
+                I also experienced more challenging activities
+                and academic projects.
+            </p>
+            <span class="lesson">
+                Lesson: Practice makes improvement possible.
+            </span>
+        </div>
+
+        <div class="card">
+            <div class="year">THIRD YEAR</div>
+            <h3>Growing as a Student</h3>
+            <p>
+                This year helped me understand more about
+                software development, teamwork, system design,
+                and creating projects that solve problems.
+            </p>
+            <span class="lesson">
+                Lesson: Patience and teamwork are important.
+            </span>
+        </div>
+
+        <div class="card">
+            <div class="year">FOURTH YEAR</div>
+            <h3>Preparing for the Future</h3>
+            <p>
+                My fourth year became an important stage
+                of applying what I learned through academic
+                projects, thesis preparation, and OJT.
+            </p>
+            <span class="lesson">
+                Lesson: Learning continues beyond the classroom.
+            </span>
+        </div>
+
+    </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+    <div class="gallery-heading">
+        <span class="gallery-tag">MY MEMORIES</span>
+        <h2>My Photo Gallery</h2>
+        <p>A collection of memories, experiences, and unforgettable moments from my college journey.</p>
+    </div>
+
+    <div class="gallery-filters">
+        <button class="filter-btn" onclick="filterGallery('college', this)">College</button>
+        <button class="filter-btn" onclick="filterGallery('ojt', this)">OJT</button>
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item college">
+            <img src="college1.jpg" alt="College memories" onclick="openImage(this)">
+            <div class="gallery-overlay">
+                <h3>College Memories</h3>
+                <p>My college journey</p>
+            </div>
+        </div>
+
+
+        <div class="gallery-item ojt">
+            <img src="memorable.jpeg" alt="OJT experience" onclick="openImage(this)">
+            <div class="gallery-overlay">
+                <h3>OJT Experience</h3>
+                <p>Learning in the workplace</p>
+            </div>
+        </div>
+
+        <div class="gallery-item ojt">
+            <img src="multimedia.jpg" alt="OJT workplace" onclick="openImage(this)">
+            <div class="gallery-overlay">
+                <h3>Workplace Training</h3>
+                <p>My professional growth</p>
+            </div>
+        </div>
+
+    </div>
+    
+
+<!-- IMAGE VIEWER -->
+<div class="image-viewer" id="imageViewer" onclick="closeImage()">
+    <span class="close-viewer">&times;</span>
+    <img id="expandedImage" src="" alt="Expanded gallery photo">
+</div>
+
+<!-- OJT -->
+<section id="ojt" class="ojt-section">
+
+    <div class="section-title">
+        <h2>My <span>OJT Experience</span></h2>
+        <p>Real experiences and lessons from the workplace.</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card ojt-card">
+            <div class="ojt-icon">️</div>
+            <div class="year">OJT POST 01</div>
+            <h3>Technical Support Experience</h3>
+            <p>
+                During my technical deployment, I experienced
+                basic computer troubleshooting, laptop
+                reformatting, printer assistance, and checking
+                computer equipment.
+            </p>
+            <span class="lesson">
+                What I learned: Technical problems require
+                patience and proper troubleshooting.
+            </span>
+        </div>
+
+        <div class="card ojt-card">
+            <div class="ojt-icon"></div>
+            <div class="year">OJT POST 02</div>
+            <h3>Hardware and Equipment Maintenance</h3>
+            <p>
+                I assisted with checking UPS units, computers,
+                printers, and other office equipment.
+                I also learned about basic network cable
+                tracing and identifying connections.
+            </p>
+            <span class="lesson">
+                What I learned: Understanding hardware
+                is an important part of IT support.
+            </span>
+        </div>
+
+        <div class="card ojt-card">
+            <div class="ojt-icon"></div>
+            <div class="year">OJT POST 03</div>
+            <h3>Multimedia and Event Support</h3>
+            <p>
+                I helped prepare microphones, speakers,
+                cables, extensions, and other equipment
+                for school events. I also assisted with
+                equipment setup and testing.
+            </p>
+            <span class="lesson">
+                What I learned: Teamwork and preparation
+                help make events successful.
+            </span>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+    <div class="section-title">
+        <h2>About <span>Me</span></h2>
+        <p>A little introduction about the student behind this blog.</p>
+    </div>
+
+    <div class="about-container">
+
+        <img src="myphoto.jpg" alt="My Profile" class="profile">
+
+        <div class="about-text">
+            <h2>Hello! I'm a Computer Science Student.</h2>
+
+            <p>
+                I am a Computer Science student who is continuously
+                learning about technology, programming, and
+                computer systems. I may not know everything yet,
+                but I am willing to learn, improve, and gain
+                new experiences.
+            </p>
+
+            <p>
+                This blog represents my growth throughout college
+                and the experiences that helped me become more
+                responsible, confident, and prepared for the future.
+            </p>
+
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Programming</span>
+                <span>Computer Troubleshooting</span>
+                <span>Teamwork</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FINAL REFLECTION -->
+<section id="reflection">
+
+    <div class="section-title">
+        <h2>My Final <span>Reflection</span></h2>
+        <p>Looking back at the experiences that shaped me.</p>
+    </div>
+
+    <div class="reflection">
+        <h2>Every Experience Has a Lesson.</h2>
+
+        <p>
+            My journey as a Computer Science student has been
+            full of challenges, discoveries, and learning
+            experiences. Throughout college, I learned that
+            becoming a better student is not only about
+            getting good grades but also about developing
+            discipline, patience, responsibility, and confidence.
+        </p>
+
+        <p>
+            My OJT experience gave me an opportunity to apply
+            some of the things I learned in school. I experienced
+            actual workplace tasks, helped with technical problems,
+            and learned how important teamwork and communication
+            are.
+        </p>
+
+        <p>
+            There are still many things I need to improve,
+            especially in my technical skills. However, I believe
+            that every challenge is an opportunity to learn.
+            I will carry these experiences as I move forward
+            toward my future career.
+        </p>
+
+        <br>
+        <h3 style="color:var(--accent)">
+            "The journey does not end here. It is only the beginning."
+        </h3>
+    </div>
+
+</section>
+
+
+<section id="contact" class="contact-section">
+
+    <h2>Let's <span>Connect!</span></h2>
+
+    <p class="contact-description">
+        Have a question, an opportunity, or just want
+        to talk about technology? Feel free to reach out!
+    </p>
+
+    <div class="contact-container">
+
+        <a href="mailto:enzoramos907@gmail.com"
+           class="contact-card">
+            <h3>📧 Email Me</h3>
+            <p>Send me an email</p>
+        </a>
+
+        <a href="https://github.com/enzoramos907-cpu"
+           target="_blank" class="contact-card">
+            <h3>💻 GitHub</h3>
+            <p>Explore my projects</p>
+        </a>
+
+        <a href="https://facebook.com/james.enzo.ramos"
+           target="_blank" class="contact-card">
+            <h3>🌐 Facebook</h3>
+            <p>Connect with me</p>
+        </a>
+
+    </div>
+
+    <div class="contact-message">
+        <h3>Let's Build Something Together!</h3>
+        <p>
+            Thank you for visiting my journey blog.
+            I look forward to learning, connecting,
+            and sharing more experiences.
+        </p>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 My CS Journey Blog | Created with HTML, CSS & JavaScript</p>
+    <p>Learning Today, Building Tomorrow. 💻</p>
+</footer>
+
+
+</body>
+</html>
+    </div>
+
+    <div class="contact-container">
+        <h2>Let's Connect!</h2>
+
+        <p>
+            Feel free to reach out if you want to connect,
+            share ideas, or talk about technology and learning.
+        </p>
+
+        <!-- Replace with your email address -->
+        <a href="mailto:yourname@email.com" class="btn">
+            Send Me an Email
+        </a>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 My CS Journey Blog | Created with HTML, CSS & JavaScript</p>
+    <p>Learning Today, Building Tomorrow. 💻</p>
+</footer>
+
+
+</body>
+</html>t">
+
+    <div class="section-title">
+        <h2>Get in <span>Touch</span></h2>
+        <p>Thank you for visiting my personal journey blog!</p>
+    </div>
+
+    <div class="contact-container">
+        <h2>Let's Connect!</h2>
+
+        <p>
+            Feel free to reach out if you want to connect,
+            share ideas, or talk about technology and learning.
+        </p>
+
+        <!-- Replace with your email address -->
+        <a href="mailto:yourname@email.com" class="btn">
+            Send Me an Email
+        </a>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 My CS Journey Blog | Created with HTML, CSS & JavaScript</p>
+    <p>Learning Today, Building Tomorrow. 💻</p>
+</footer>
+
+
+</body>
+</html>ch</span></h2>
+        <p>Thank you for visiting my personal journey blog!</p>
+    </div>
+
+    <div class="contact-container">
+        <h2>Let's Connect!</h2>
+
+        <p>
+            Feel free to reach out if you want to connect,
+            share ideas, or talk about technology and learning.
+        </p>
+
+        <!-- Replace with your email address -->
+        <a href="mailto:yourname@email.com" class="btn">
+            Send Me an Email
+        </a>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 My CS Journey Blog | Created with HTML, CSS & JavaScript</p>
+    <p>Learning Today, Building Tomorrow. 💻</p>
+</footer>
+
+
+</body>
+</html>rd
+            toward my future career.
+        </p>
+
+        <br>
+        <h3 style="color:var(--accent)">
+            "The journey does not end here. It is only the beginning."
+        </h3>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+    <div class="section-title">
+        <h2>Get in <span>Touch</span></h2>
+        <p>Thank you for visiting my personal journey blog!</p>
+    </div>
+
+    <div class="contact-container">
+        <h2>Let's Connect!</h2>
+
+        <p>
+            Feel free to reach out if you want to connect,
+            share ideas, or talk about technology and learning.
+        </p>
+
+        <!-- Replace with your email address -->
+        <a href="mailto:yourname@email.com" class="btn">
+            Send Me an Email
+        </a>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 My CS Journey Blog | Created with HTML, CSS & JavaScript</p>
+    <p>Learning Today, Building Tomorrow. 💻</p>
+</footer>
+
+
+</body>
+</html>n changeTheme() {
+    document.body.classList.toggle("light");
+
+    const button = document.querySelector(".theme-btn");
+
+    if (document.body.classList.contains("light")) {
+        button.innerHTML = "🌙 Dark Mode";
+    } else {
+        button.innerHTML = "☀ Change Theme";
+    }
+}
+</script>
+
+</body>
+  </html>
